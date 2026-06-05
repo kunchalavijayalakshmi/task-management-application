@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TaskFlow - Task Management</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>TaskFlow - Task Management</h1>
+</header>
+
+<div class="container">
+
+    <div class="dashboard">
+        <div class="counter">
+            <h3>To Do</h3>
+            <span id="todoCount">0</span>
+        </div>
+
+        <div class="counter">
+            <h3>In Progress</h3>
+            <span id="progressCount">0</span>
+        </div>
+
+        <div class="counter">
+            <h3>Done</h3>
+            <span id="doneCount">0</span>
+        </div>
+    </div>
+
+    <div class="form-container">
+        <h2>Add New Task</h2>
+
+        <input type="text" id="title" placeholder="Task Title">
+
+        <textarea id="description" placeholder="Task Description"></textarea>
+
+        <select id="status">
+            <option value="To Do">To Do</option>
+            <option value="In Progress">In Progress</option>
+            <option value="Done">Done</option>
+        </select>
+
+        <select id="priority">
+            <option value="Low">Low</option>
+            <option value="Medium" selected>Medium</option>
+            <option value="High">High</option>
+        </select>
+
+        <input type="text" id="dueDate" placeholder="dd-mm-yyyy">
+
+        <button class="add-btn" onclick="addTask()">Add Task</button>
+    </div>
+
+    <div class="task-grid" id="taskList"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
